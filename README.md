@@ -1,4 +1,4 @@
-# Competitive_biters
+# Competitive biters
 A Factorio mod to make some RNG aspects of Factorio dependant on the world seed, and overall be more predictable
 
 
